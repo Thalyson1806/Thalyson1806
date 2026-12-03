@@ -1,111 +1,64 @@
 <h1 align="center">Thalyson Lima</h1>
-<h3 align="center">Full Stack Developer · C# .NET · Python · React · GCP</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/thalyson-lima-248510293/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:thalyson1806@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=560&lines=Software+Engineer;Backend+C%23+.NET+%C2%B7+Python;Cloud+%26+DevOps+%C2%B7+GCP+%C2%B7+Azure+%C2%B7+Kubernetes" alt="Software Engineer · Backend C# .NET · Cloud & DevOps" />
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/thalyson-lima-248510293/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://thalysonportfolio.vercel.app"><img src="https://img.shields.io/badge/Portfólio-111827?style=flat-square&logo=vercel&logoColor=white" alt="Portfólio" /></a>
+  <a href="mailto:thalyson1806@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=flat-square&logo=gmail&logoColor=white" alt="E-mail" /></a>
+  <img src="https://img.shields.io/badge/Suzano,_SP-Brasil-2ea44f?style=flat-square" alt="Suzano, SP" />
 </p>
 
 ---
 
-## 👨‍💻 Sobre mim
+### 👨‍💻 Sobre mim
 
-Desenvolvedor full stack com mais de 3 anos de experiência construindo sistemas reais — desde APIs até interfaces usadas no chão de fábrica.
+Software Engineer com **mais de 4 anos** desenvolvendo sistemas que rodam em produção, com foco em **Backend C# .NET**, **Python**, **Cloud** e **DevOps**. Trabalho de ponta a ponta: arquitetura, código, deploy e sustentação.
 
-Trabalhei como freelancer por 3 anos entregando sistemas completos para pequenas empresas, e depois como desenvolvedor em uma indústria metalúrgica, onde construí do zero plataformas logísticas, sistemas de gestão, automações e pipelines de dados em produção.
-
-Gosto de código que escala, de soluções que realmente resolvem problemas e de entregar software que as pessoas usam de verdade.
-
-Atualmente cursando **Engenharia de Software** na UMC e sempre buscando evoluir.
-
----
-
-## ⚙️ Stack
-
-**Linguagens**
-
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-
-**Backend**
-
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-109989?style=for-the-badge&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-
-**Frontend & Mobile**
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-
-**Cloud & DevOps**
-
-![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-**Bancos de Dados**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+- ⚡ Automatizei a importação de arquivos **EDI (EDIFACT)** e reduzi um dia inteiro de processamento para **cerca de 1 minuto**
+- 🖥️ Criei uma plataforma de **monitoramento de servidores em tempo real** com agente .NET multiplataforma e SignalR
+- ☁️ Construí pipelines no **GCP** com Cloud Storage, Cloud Tasks e BigQuery
+- 🛠️ Hoje cuido de infraestrutura em escala (**4.000+ máquinas**, AD, redes, ZTNA) e automatizo rotinas com **Python** e **PowerShell**
+- 🎓 Cursando **Engenharia de Software** na UMC
 
 ---
 
-## 🚀 Projetos em Destaque
-
-### 🗂️ [file-up-service](https://github.com/Thalyson1806/file-up-service)
-Plataforma de upload e processamento assíncrono de arquivos integrada ao GCP. Recebe arquivos via FastAPI, armazena no Cloud Storage, enfileira no Cloud Tasks com retry automático, registra metadados no PostgreSQL e audita eventos no BigQuery com histórico imutável consultável via SQL. Frontend Angular com drag & drop e status em tempo real.
-
-`Python` `FastAPI` `GCP` `Cloud Tasks` `BigQuery` `PostgreSQL` `Angular` `Docker`
-
----
-
-### 🦺 [epi-manager](https://github.com/Thalyson1806/epi-manager)
-Sistema corporativo de gestão eletrônica de EPIs com identificação biométrica (DigitalPersona), fluxo guiado em 4 etapas, geração de Ficha EPI15 no padrão NR-6, alertas por e-mail e controle de acesso por perfil.
-
-`C# .NET 8` `Python` `React 18` `TypeScript` `PostgreSQL` `Docker` `Clean Architecture`
-
----
-
-### 🚛 [LogiMaster](https://github.com/Thalyson1806/LogiMaster)
-Sistema logístico full stack com EDI (EDIFACT), romaneios, faturamento, rastreamento de motoristas em tempo real via SignalR, geração de PDF, controle de armazém e app mobile com GPS.
-
-`C# .NET 8` `Next.js` `React Native` `Expo` `TypeScript` `PostgreSQL` `SignalR` `Clean Architecture`
-
----
-
-### 🖥️ [monitor-web](https://github.com/Thalyson1806/monitor-web)
-Monitoramento de servidores self-hosted com agente .NET multiplataforma, dashboard ao vivo via SignalR, alertas automáticos de CPU/RAM/Disco e modo wall para exibição em TV na sala de servidores.
-
-`C# .NET 8` `React 18` `TypeScript` `PostgreSQL` `SignalR` `Docker`
-
----
-
-### ✅ [TaskManagerAPI](https://github.com/Thalyson1806/TaskManagerAPI)
-API REST de gerenciamento de tarefas com autenticação JWT, sistema de roles (Admin/User), hash de senhas com BCrypt, arquitetura em camadas e documentação Swagger interativa.
-
-`C# .NET 8` `ASP.NET Core` `Entity Framework Core` `MySQL` `JWT` `BCrypt` `Swagger`
-
----
-
-## 📊 GitHub Stats
+### 🧰 Stack
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Thalyson1806&theme=dark&hide_border=true&locale=pt_BR" alt="GitHub Streak" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,python,ts,js,java,nodejs,fastapi,flask&perline=9" alt="Linguagens e backend" /><br/>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,angular,gcp,azure,docker,kubernetes,linux,powershell&perline=9" alt="Frontend, cloud e infraestrutura" /><br/>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,git,github,githubactions,vscode&perline=7" alt="Bancos de dados e ferramentas" />
+</p>
+
+<p align="center"><sub>Também: SQL Server · Entity Framework Core · SignalR · JWT · Clean Architecture · React Native/Expo · Windows Server · Active Directory</sub></p>
+
+---
+
+### 🚀 Projetos em destaque
+
+| Projeto | O que é | Stack |
+|---|---|---|
+| 🚛 [**LogiMaster**](https://github.com/Thalyson1806/LogiMaster) | Sistema logístico com EDI, romaneios, faturamento, rastreamento em tempo real e app mobile com GPS | `.NET 8` `Next.js` `React Native` `PostgreSQL` `SignalR` |
+| 🖥️ [**monitor-web**](https://github.com/Thalyson1806/monitor-web) | Monitoramento de servidores self-hosted: agente .NET, dashboard ao vivo, alertas de CPU/RAM/disco e modo wall para TV | `.NET 8` `React` `SignalR` `PostgreSQL` `Docker` |
+| 🗂️ [**file-up-service**](https://github.com/Thalyson1806/file-up-service) | Upload e processamento assíncrono no GCP, com fila no Cloud Tasks e auditoria no BigQuery | `Python` `FastAPI` `GCP` `Angular` `Docker` |
+| 🦺 [**epi-manager**](https://github.com/Thalyson1806/epi-manager) | Gestão de EPIs com biometria, Ficha EPI15 (NR-6), alertas por e-mail e controle de acesso | `.NET 8` `Python` `React` `PostgreSQL` `Docker` |
+| 📡 [**pipewatch**](https://github.com/Thalyson1806/pipewatch) | Painel em tempo real de eventos do Pipefy via webhook e SSE, rodando no Cloud Run | `Flask` `Cloud Run` `Cloud SQL` `TypeScript` |
+| ✅ [**TaskManagerAPI**](https://github.com/Thalyson1806/TaskManagerAPI) | API REST com JWT, roles, BCrypt, arquitetura em camadas e Swagger | `ASP.NET Core` `EF Core` `MySQL` |
+
+---
+
+### 📊 Atividade
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Thalyson1806&theme=github-dark-blue&hide_border=true&locale=pt_BR" alt="GitHub streak" />
 </p>
 
 ---
 
-<p align="center">Aberto a oportunidades remotas e presenciais na região de SP · thalyson1806@gmail.com</p>
+<p align="center">
+  <b>Aberto a oportunidades</b> em Backend .NET, Cloud e DevOps · remoto ou híbrido em SP<br/>
+  <a href="https://www.linkedin.com/in/thalyson-lima-248510293/">Vamos conversar no LinkedIn</a>
+</p>
